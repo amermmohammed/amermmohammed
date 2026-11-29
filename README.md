@@ -17,9 +17,9 @@
 <!-- videos:start style=cards -->
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=P_nntOZfuAI"><img src="https://i.ytimg.com/vi/P_nntOZfuAI/mqdefault.jpg" alt="Shopware app notifications and cleanup: a nightly check and webhooks" width="100%"></a><br><a href="https://www.youtube.com/watch?v=P_nntOZfuAI">Shopware app notifications and cleanup: a nightly check and webhooks</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=pg72on3Ruog"><img src="https://i.ytimg.com/vi/pg72on3Ruog/mqdefault.jpg" alt="Reading the shop&#x27;s data from a Shopware app: permissions and the Admin API" width="100%"></a><br><a href="https://www.youtube.com/watch?v=pg72on3Ruog">Reading the shop&#x27;s data from a Shopware app: permissions and the Admin API</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=ejH1dROc-rA"><img src="https://i.ytimg.com/vi/ejH1dROc-rA/mqdefault.jpg" alt="An external API in a Shopware app: a nightly sync with Symfony" width="100%"></a><br><a href="https://www.youtube.com/watch?v=ejH1dROc-rA">An external API in a Shopware app: a nightly sync with Symfony</a></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=CGFFUEQOvw8"><img src="https://i.ytimg.com/vi/CGFFUEQOvw8/mqdefault.jpg" alt="A page in the Shopware admin: app modules and the Meteor Admin SDK" width="100%"></a><br><a href="https://www.youtube.com/watch?v=CGFFUEQOvw8">A page in the Shopware admin: app modules and the Meteor Admin SDK</a></td>
 </tr>
 </table>
 <!-- videos:end -->
