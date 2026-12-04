@@ -17,9 +17,9 @@
 <!-- videos:start style=cards -->
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=YT3I0tUT6iY"><img src="https://i.ytimg.com/vi/YT3I0tUT6iY/mqdefault.jpg" alt="Taking a Shopware app live: HTTPS, the app secret and a release zip" width="100%"></a><br><a href="https://www.youtube.com/watch?v=YT3I0tUT6iY">Taking a Shopware app live: HTTPS, the app secret and a release zip</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=mxDY2awNpFM"><img src="https://i.ytimg.com/vi/mxDY2awNpFM/mqdefault.jpg" alt="Shopware app settings and translations: config.xml and App Scripts" width="100%"></a><br><a href="https://www.youtube.com/watch?v=mxDY2awNpFM">Shopware app settings and translations: config.xml and App Scripts</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=P_nntOZfuAI"><img src="https://i.ytimg.com/vi/P_nntOZfuAI/mqdefault.jpg" alt="Shopware app notifications and cleanup: a nightly check and webhooks" width="100%"></a><br><a href="https://www.youtube.com/watch?v=P_nntOZfuAI">Shopware app notifications and cleanup: a nightly check and webhooks</a></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=pg72on3Ruog"><img src="https://i.ytimg.com/vi/pg72on3Ruog/mqdefault.jpg" alt="Reading the shop&#x27;s data from a Shopware app: permissions and the Admin API" width="100%"></a><br><a href="https://www.youtube.com/watch?v=pg72on3Ruog">Reading the shop&#x27;s data from a Shopware app: permissions and the Admin API</a></td>
 </tr>
 </table>
 <!-- videos:end -->
