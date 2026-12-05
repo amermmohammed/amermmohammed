@@ -30,6 +30,8 @@
 
 <br>
 
+<p align="center"><a href="https://git-wrapped.com/profiles/amermmohammed"><img alt="My 2026 GitHub Wrapped" src="https://git-wrapped.com/api/github/wrapped-card?username=amermmohammed&amp;theme=0" width="600"></a></p>
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/certificate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/certificate-light.svg"><img alt="A joke certificate claiming this profile was made entirely by hand and that Claude definitely did not help." src="assets/certificate-light.svg" width="100%"></picture></p>
 
 <details><summary>Still suspicious? Run <code>git blame</code></summary><pre>e5f1a02 (Amer   03:12) every pixel of this profile
