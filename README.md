@@ -17,9 +17,9 @@
 <!-- videos:start style=cards -->
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=x_ApNjlbRbE"><img src="https://i.ytimg.com/vi/x_ApNjlbRbE/mqdefault.jpg" alt="Numbers and arithmetic | PHP from Zero to Hero, chapter 9" width="100%"></a><br><a href="https://www.youtube.com/watch?v=x_ApNjlbRbE">Numbers and arithmetic | PHP from Zero to Hero, chapter 9</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=0GAqAjgwxjc"><img src="https://i.ytimg.com/vi/0GAqAjgwxjc/mqdefault.jpg" alt="Strings | PHP from Zero to Hero, chapter 8" width="100%"></a><br><a href="https://www.youtube.com/watch?v=0GAqAjgwxjc">Strings | PHP from Zero to Hero, chapter 8</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=8YDA9mQbtq4"><img src="https://i.ytimg.com/vi/8YDA9mQbtq4/mqdefault.jpg" alt="Data types | PHP from Zero to Hero, chapter 7" width="100%"></a><br><a href="https://www.youtube.com/watch?v=8YDA9mQbtq4">Data types | PHP from Zero to Hero, chapter 7</a></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=BLQz1S2rrD4"><img src="https://i.ytimg.com/vi/BLQz1S2rrD4/mqdefault.jpg" alt="Variables and naming | PHP from Zero to Hero, chapter 6" width="100%"></a><br><a href="https://www.youtube.com/watch?v=BLQz1S2rrD4">Variables and naming | PHP from Zero to Hero, chapter 6</a></td>
 </tr>
 </table>
 <!-- videos:end -->
